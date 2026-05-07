@@ -1,11 +1,9 @@
-"""Random Mode — random root + random interval every question."""
-
 import random
 
 from rich.console import Console
 from rich.panel import Panel
 
-from main import (
+from shares import (
     INTERVALS,
     SHARP_NOTES,
     ask_question,

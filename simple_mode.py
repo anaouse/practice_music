@@ -8,14 +8,13 @@ from rich.panel import Panel
 from rich.rule import Rule
 from rich.table import Table
 
-from main import (
+from shares import (
     INTERVALS,
     LEVEL_INTERVALS,
     SHARP_NOTES,
     ask_question,
     normalize,
     note_to_index,
-    show_score,
     show_summary,
 )
 
